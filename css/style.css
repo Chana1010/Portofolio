@@ -1,0 +1,131 @@
+
+body {
+    margin: 0;
+    padding: 30px;
+    background-color: #f7f6f3;
+    color: #a98980;
+    font-family: "Nunito Sans", Arial, sans-serif;
+}
+
+h1 {
+    margin-top: 60px;
+    margin-bottom: 10px;
+    color: #a98980;
+    font-family: "Fredoka", Arial, sans-serif;
+    font-size: 90px;
+    line-height: 1.1;
+    text-align: center;
+}
+
+h1 span {
+    display: block;
+}
+
+.second-name {
+    margin-left: 200px;
+}
+
+.subtitle {
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+
+.main-content {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.photo {
+    width: 400px;
+    height: 650px;
+    border-radius: 200px;
+    object-fit: cover;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.buttons a {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: #dfd0c2;
+    color: #a98980;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    text-decoration: none;
+}
+
+.section {
+    max-width: 1000px;
+    margin: 0 auto 60px;
+    padding: 25px 0;
+    border-top: 1px solid #dfd0c2;
+}
+
+.section h2 {
+    font-family: "Fredoka", Arial, sans-serif;
+    font-size: 35px;
+}
+
+.project {
+    margin-bottom: 35px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #dfd0c2;
+}
+
+.project-details summary {
+    width: 300px;
+    max-width: 100%;
+    cursor: pointer;
+}
+
+.project-image {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.project-details[open] .project-image {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+}
+
+.pdf-cover {
+    width: 300px;
+    height: 200px;
+    background-color: #dfd0c2;
+    color: #a98980;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+}
+
+.project iframe {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: 450px;
+    border: 0;
+}
+
+.project a {
+    color: #8e6b62;
+}
+
+.footer {
+    padding: 20px;
+    text-align: center;
+}
